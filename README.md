@@ -9,7 +9,7 @@ A multiplayer networking quiz party game. Skeletons stand on the sea floor aroun
 - **Practice vs Bots** is solo play against bot skeletons.
 
 Rules:
-- On your turn, type your answer and press Enter.
+- On your turn, type your answer and press Enter. Right or wrong, the cannon then moves on to the next skeleton. A wrong answer passes the same question along, and only right answers count toward winning a heart back.
 - **Name-one** prompts (for example "Name a DNS record type") have many right answers. The prompt stays until every answer has been found, then the game moves on. Repeats don't count.
 - **★ Test questions** come from the Cyber 2 Gimkit set. You type these answers too. Press **💡 HINT** to see the four choices as a dropdown, then type the right one.
 - When the cannon fires on you, you lose a heart, and test questions show the right answer. Every 6 right answers wins a heart back. The last skeleton standing wins.
