@@ -10,8 +10,9 @@ A multiplayer networking quiz party game. Skeletons stand on the sea floor aroun
 
 Rules:
 - On your turn, type your answer and press Enter. Right or wrong, the cannon then moves on to the next skeleton. A wrong answer passes the same question along, and only right answers count toward winning a heart back.
-- **Name-one** prompts (for example "Name a DNS record type") have many right answers. The prompt stays until every answer has been found, then the game moves on. Repeats don't count.
+- **Name-one** prompts (for example "Name a DNS record type") have many right answers. The prompt stays until every answer has been found, then the game moves on. Repeats don't count. If everyone's stuck, every player can vote with **💡 HINT?**. Once every human player has voted (bots go along with the humans), the answers nobody has found yet show as first letters and blanks.
 - **★ Test questions** come from the Cyber 2 Gimkit set. You type these answers too. Press **💡 HINT** to see the four choices as a dropdown, then type the right one.
+- After you answer, or get blasted, the right answer pops up on your screen only, so the next player still has to work it out.
 - When the cannon fires on you, you lose a heart, and test questions show the right answer. Every 6 right answers wins a heart back. The last skeleton standing wins.
 
 ## Questions
