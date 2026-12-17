@@ -5,19 +5,21 @@ A multiplayer networking quiz party game. Skeletons stand on the sea floor aroun
 ## Playing
 
 - **Quick Play** puts you in an open public room, or opens one and waits. The game starts on its own about 10 seconds after a second player arrives.
-- **Host a Party** gives you a 4-letter code and an invite link. Your friend enters the code and presses **Join** (or just opens the link). The host picks the hearts, fuse length, question mix and units, then presses **Start**.
+- **Host a Party** gives you a 4-letter code and an invite link. Your friend enters the code and presses **Join** (or just opens the link). The host picks the hearts, fuse length, question mix, units and **Everybody answers MCQ**, then presses **Start**.
 - **Practice vs Bots** is solo play against bot skeletons.
 
 Rules:
-- On your turn, type your answer and press Enter. Right or wrong, the cannon then moves on to the next skeleton. A wrong answer passes the same question along, and only right answers count toward winning a heart back.
+- On your turn, type your answer and press Enter. A wrong answer doesn't pass the turn: keep trying until you get it right, while the cannon keeps charging. A right answer moves the cannon on to the next skeleton.
 - **Name-one** prompts (for example "Name a DNS record type") have many right answers. The prompt stays until every answer has been found, then the game moves on. Repeats don't count. If everyone's stuck, every player can vote with **💡 HINT?**. Once every human player has voted (bots go along with the humans), the answers nobody has found yet show as first letters and blanks.
-- **★ Test questions** come from the Cyber 2 Gimkit set. You type these answers too. Press **💡 HINT** to see the four choices as a dropdown, then type the right one. Each test question allows one wrong answer. The second wrong answer (from anyone) fires the cannon at whoever gave it, so you can't just try every choice.
-- After you answer, or get blasted, the right answer pops up on your screen only, so the next player still has to work it out.
-- When the cannon fires on you, you lose a heart, and test questions show the right answer. Every 6 right answers wins a heart back. The last skeleton standing wins.
+- **★ Test questions** come from the Cyber 2 Gimkit set. You type these answers too, in your own words. Press **💡 HINT** to see the four choices as a dropdown, then type the right one or just its letter (A, B, C or D). Each player gets two guesses per test question. A second wrong guess fires the cannon at you, so you can't just try every choice.
+- **Everybody answers MCQ** (a lobby setting, on by default): on test questions every skeleton has to answer before the question changes. The cannon goes around to everyone who hasn't answered yet. What people type stays hidden: their speech bubble shows dots while they type, then a ✓ or ✗. Turn it off and a test question changes as soon as someone gets it right.
+- Answer checking is forgiving: "the physical layer", "L1", "layer one" and "1" all count, so do "port 443", "a mesh topology", plurals and small typos. Typing one of the wrong choices never counts.
+- When you get it right, or get blasted, the right answer pops up on your screen only, so the next player still has to work it out.
+- When the cannon fires on you, you lose a heart. Every 6 right answers wins a heart back. The last skeleton standing wins.
 
 ## Questions
 
-`js/questions.js` holds every question, grouped by unit and topic from the Networking Study Guide (Units 1, 3, 4, 5 and 6), plus all 30 Gimkit questions (marked `true`, shown as ★). Each test question lists the typed answers it accepts. Add or edit questions there.
+`js/questions.js` holds every question, grouped by unit and topic from the Networking Study Guide (Units 1, 3, 4, 5 and 6), plus all 30 Gimkit questions (marked `true`, shown as ★). Each test question lists the typed answers it accepts. Add or edit questions there. To check the answer matching after a change, load the file in Node and call `matchMcq(item, text)` / `matchAnswer(item, text)`.
 
 ## How it works
 
