@@ -9,17 +9,18 @@ A multiplayer networking quiz party game. Skeletons stand on the sea floor aroun
 - **Practice vs Bots** is solo play against bot skeletons.
 
 Rules:
-- On your turn, type your answer and press Enter. A wrong answer doesn't pass the turn: keep trying until you get it right, while the cannon keeps charging. A right answer moves the cannon on to the next skeleton.
+- On your turn, type your answer and press Enter. A wrong answer doesn't pass the turn: on name-one prompts you can keep trying as many times as you like until you get it right or the cannon fires. A right answer moves the cannon on to the next skeleton.
 - **Name-one** prompts (for example "Name a DNS record type") have many right answers. The prompt stays until every answer has been found, then the game moves on. Repeats don't count. If everyone's stuck, every player can vote with **💡 HINT?**. Once every human player has voted (bots go along with the humans), the answers nobody has found yet show as first letters and blanks.
-- **★ Test questions** come from the Cyber 2 Gimkit set. You type these answers too, in your own words. Press **💡 HINT** to see the four choices as a dropdown, then type the right one or just its letter (A, B, C or D). Each player gets two guesses per test question. A second wrong guess fires the cannon at you, so you can't just try every choice.
+- **★ Real test questions** are the 30 questions from the actual Cyber 2 test, with the test's own answer choices. The lobby's **REAL TEST** question mode plays only those; **ALL MCQ** adds the study-guide multiple choice too. You type these answers too, in your own words. Press **💡 HINT** to see the four choices as a dropdown, then type the right one or just its letter (A, B, C or D). Each player gets two guesses per test question. A second wrong guess fires the cannon at you, so you can't just try every choice.
 - **Everybody answers MCQ** (a lobby setting, on by default): on test questions every skeleton has to answer before the question changes. The cannon goes around to everyone who hasn't answered yet. While you still have to answer, what others type stays hidden: their speech bubble shows dots while they type, then a ✓ or ✗. Once you're done with the question (right, blasted or out), you see what everyone types and answers again. Turn it off and a test question changes as soon as someone gets it right.
 - Answer checking is forgiving: "the physical layer", "L1", "layer one" and "1" all count, so do "port 443", "a mesh topology", plurals and small typos. Typing one of the wrong choices never counts.
 - When you get it right, or get blasted, the right answer pops up on your screen only, so the next player still has to work it out.
-- When the cannon fires on you, you lose a heart. Every 6 right answers wins a heart back. The last skeleton standing wins.
+- When the cannon fires on you, you lose a heart and the cannon moves on to the next skeleton. Every 6 right answers wins a heart back. The last skeleton standing wins.
+- **Written response prep**: the real test ends with a 10-point written response (compare static and dynamic routing: one key difference, when static is better and why, when dynamic is better and why). Nobody writes an essay in the game, but **written response prep** on the home screen (or **📝 WRITTEN** in the lobby) shows what to cover and a sample full-credit answer, and the "Written Response: Static vs. Dynamic" topic drills every fact it needs.
 
 ## Questions
 
-`js/questions.js` holds every question, grouped by unit and topic from the Networking Study Guide (Units 1, 3, 4, 5 and 6), plus all 30 Gimkit questions (marked `true`, shown as ★). Each test question lists the typed answers it accepts. Add or edit questions there. To check the answer matching after a change, load the file in Node and call `matchMcq(item, text)` / `matchAnswer(item, text)`.
+`js/questions.js` holds every question, grouped by unit and topic from the Networking Study Guide (Units 1, 3, 4, 5 and 6), plus the 30 questions from the real Cyber 2 test (marked `true`, shown as ★ REAL TEST). Each test question lists the typed answers it accepts. Add or edit questions there. To check the answer matching after a change, load the file in Node and call `matchMcq(item, text)` / `matchAnswer(item, text)`.
 
 ## How it works
 
