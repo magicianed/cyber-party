@@ -5,8 +5,9 @@ A multiplayer networking quiz party game. Skeletons stand on the sea floor aroun
 ## Playing
 
 - **Quick Play** puts you in an open public room, or opens one and waits. The game starts on its own about 10 seconds after a second player arrives.
-- **Host a Party** gives you a 4-letter code and an invite link. Your friend enters the code and presses **Join** (or just opens the link). The host picks the hearts, fuse length, question mix, units and **Everybody answers MCQ**, then presses **Start**.
-- **Practice vs Bots** is solo play against bot skeletons.
+- **Host a Party** gives you a 4-letter code and an invite link. Your friend enters the code and presses **Join** (or just opens the link). The host picks the hearts, fuse length, question mix (**REAL TEST** by default), units and **Everybody answers MCQ**, then presses **Start**. With a multiple-choice-only question mix (REAL TEST or ALL MCQ) the cannon fuse can be set to **OFF**: then the cannon only fires when someone misses a question twice. It's on by default.
+- **Solo / Bots** starts a game on your own. Play solo (the questions keep coming until your hearts run out) or add bots with **+ BOT** / **− BOT**. A hosted party can also start with just you.
+- **Quiz** is a no-cannon study mode with the 30 real test questions: the question at the top and four coloured answers at the bottom (click, or press 1–4 / A–D). A wrong pick shows the right answer and makes you wait 3 seconds. **END** (top left) shows the questions you missed (open) and the ones you got right (collapsed), each with **▶ PLAY JUST THESE**. **PLAY AGAIN** replays the same set; **CLOSE** goes back to the main menu.
 
 Rules:
 - On your turn, type your answer and press Enter. A wrong answer doesn't pass the turn: on name-one prompts you can keep trying as many times as you like until you get it right or the cannon fires. A right answer moves the cannon on to the next skeleton.
